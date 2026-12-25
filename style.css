@@ -95,6 +95,16 @@ h2 { font-size: clamp(1.55rem, 3.4vw, 2.2rem); line-height: 1.32; letter-spacing
 .submit .btn:hover { background: var(--creative); border-color: var(--creative); color: var(--ink); }
 .submit a:focus-visible { outline-color: var(--creative); }
 
+.more { margin-top: 28px; }
+.more[hidden] { display: none; }
+.videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; margin-top: 26px; }
+.videos a { display: block; text-decoration: none; }
+.videos img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 12px; border-radius: 4px; background: var(--line); }
+.videos strong { display: block; line-height: 1.5; }
+.videos a:hover strong { text-decoration: underline; }
+.videos span { color: var(--soft); font-size: .94rem; }
+.submit .copy { margin-left: 4px; background: transparent; color: #fff; }
+.submit .address { margin-top: 14px; color: #c3cad8; }
 .quote { font-size: 1.22rem; font-weight: 650; line-height: 1.65; }
 footer { padding: 40px 0 56px; border-top: 1px solid var(--line); color: var(--soft); }
 .links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
@@ -128,7 +138,7 @@ footer p { margin-top: 12px; }
   .book-title, .book-date { padding-inline: 6px; }
   .hero { padding: 32px 0 36px; }
   section { padding: 48px 0; }
-  .split { grid-template-columns: 1fr; }
+  .split, .videos { grid-template-columns: 1fr; }
   .cv { padding: 34px 22px; }
   .cv section { grid-template-columns: 1fr; }
 }
