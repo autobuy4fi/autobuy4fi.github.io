@@ -12,6 +12,9 @@ const FIELDS = {
 };
 
 const BOOKS = [
+  { id: "66992518", date: "2018.11", series: "된다!", title: "맥북&아이맥", note: "맥OS 모하비", field: "creative" },
+  { id: "69666012", date: "2019.02", series: "된다!", title: "네이버 블로그&포스트", note: "개정 2판", field: "marketing" },
+  { id: "76182394", date: "2019.07", series: "된다!", title: "7일 실무 엑셀", field: "office" },
   { id: "84937604", date: "2019.12", series: "", title: "기계는 어떻게 생각하는가?", award: "2020 세종도서 선정", field: "dev" },
   { id: "89593210", date: "2020.03", series: "된다!", title: "네이버 블로그&포스트", note: "개정 3판", field: "marketing" },
   { id: "90925620", date: "2020.06", series: "된다!", title: "7일 유튜브 영상 편집 with 베가스 프로", field: "creative" },
